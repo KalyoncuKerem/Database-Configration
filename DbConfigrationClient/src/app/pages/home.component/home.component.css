@@ -1,0 +1,200 @@
+
+
+/* ---------------------------------------------
+ * Renk değişkenleri (navbar ile uyumlu)
+ * ------------------------------------------- */
+:host {
+  --river-primary-700: #6A0DAD;
+  --river-primary-500: #9B4DCA;
+  --river-primary-300: #B789E6;
+  --river-bg: #0f0f13;
+}
+
+/* Sayfa yerleşimi */
+:host {
+  display: block;
+  padding: 16px;
+  background: transparent;
+}
+
+/* ---------------------------------------------
+ * Card
+ * ------------------------------------------- */
+.example-card {
+  max-width: 960px;
+  margin: 24px auto;
+  border-radius: 16px;
+  overflow: hidden; /* header şeridi düzgün görünsün */
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(106, 13, 173, 0.25);
+}
+
+/* Header: navbar'la aynı ruhta ince gradyan şerit */
+.example-card .mat-mdc-card-header {
+  position: relative;
+  padding: 20px 24px;
+  justify-content: center;
+  text-align: center;
+   border-bottom: 1px solid rgba(106, 13, 173, 0.3); /* çizgi */
+  margin-bottom: 12px;       /* çizgi ile içerik arasında boşluk */
+}
+
+.example-card .mat-mdc-card-header::before {
+  content: "";
+  position: absolute;
+  inset: 0 0 auto 0;
+  height: 4px;
+  background: linear-gradient(135deg, var(--river-primary-700), var(--river-primary-500));
+}
+
+.example-card .mat-mdc-card-header p,
+.example-card .mat-mdc-card-header .mat-mdc-card-header-text {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #1f1f28;
+}
+
+/* Card content boşlukları */
+.example-card .mat-mdc-card-content {
+  padding: 20px 24px 8px 24px;
+}
+
+/* Actions alt alanı */
+.example-card .mat-mdc-card-actions {
+  padding: 8px 24px 20px 24px;
+  display: flex;
+  gap: 12px;
+  justify-content: flex-end;
+}
+
+/* ---------------------------------------------
+ * Form grid
+ * ------------------------------------------- */
+.example-container {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+}
+
+@media (max-width: 768px) {
+  .example-container {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Tüm alanlar %100 genişlikte */
+mat-form-field {
+  width: 100%;
+}
+
+/* ---------------------------------------------
+ * Angular Material (MDC) – navbar renkleriyle uyum
+ * Not: ::ng-deep, component-scoped CSS’ten MDC iç yapısına ulaşmak için kullanıldı.
+ * ------------------------------------------- */
+
+/* Etiket rengi (focus/hover) */
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mdc-floating-label {
+  color: var(--river-primary-700) !important;
+}
+
+/* Caret (imleç) rengi */
+:host ::ng-deep .mat-mdc-text-field-input,
+:host ::ng-deep .mdc-text-field__input {
+  caret-color: var(--river-primary-700);
+}
+
+/* Outlined kenarlık renkleri (normal/hover/focus) */
+:host ::ng-deep .mat-mdc-form-field .mdc-notched-outline__leading,
+:host ::ng-deep .mat-mdc-form-field .mdc-notched-outline__trailing,
+:host ::ng-deep .mat-mdc-form-field .mdc-notched-outline__notch {
+  border-color: rgba(106, 13, 173, 0.28);
+}
+
+:host ::ng-deep .mat-mdc-form-field:hover .mdc-notched-outline__leading,
+:host ::ng-deep .mat-mdc-form-field:hover .mdc-notched-outline__trailing,
+:host ::ng-deep .mat-mdc-form-field:hover .mdc-notched-outline__notch {
+  border-color: rgba(106, 13, 173, 0.48);
+}
+
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline__leading,
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline__trailing,
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mdc-notched-outline__notch {
+  border-color: var(--river-primary-700) !important;
+}
+
+/* Hint ve sayıcı renkleri */
+:host ::ng-deep .mat-mdc-form-field-hint-wrapper,
+:host ::ng-deep .mat-mdc-form-field-hint {
+  color: rgba(31, 31, 40, 0.6);
+}
+
+:host ::ng-deep .mat-mdc-form-field.mat-focused .mat-mdc-form-field-hint {
+  color: var(--river-primary-700);
+}
+
+/* Select ok işareti ve odak rengi */
+:host ::ng-deep .mat-mdc-select-arrow {
+  color: var(--river-primary-700);
+}
+
+/* Seçili/hover seçenekler (menü) */
+:host ::ng-deep .mat-mdc-select-panel .mat-mdc-option.mdc-list-item--selected .mdc-list-item__primary-text {
+  color: var(--river-primary-700);
+  font-weight: 600;
+}
+:host ::ng-deep .mat-mdc-select-panel .mat-mdc-option:not(.mdc-list-item--disabled):hover .mdc-list-item__primary-text {
+  color: var(--river-primary-700);
+}
+
+/* Input placeholder tonu */
+:host ::ng-deep .mdc-text-field__input::placeholder {
+  color: rgba(31, 31, 40, 0.45);
+}
+
+/* Küçük görsel rötuşlar */
+:host ::ng-deep .mat-mdc-form-field {
+  --mdc-shape-small: 12px; /* köşeleri biraz yumuşat */
+}
+
+
+
+.encrypted-value {
+  display: block;
+  width: 100%;
+  word-wrap: break-word;
+  overflow-wrap: break-word;
+  white-space: normal;
+  font-family: monospace; /* opsiyonel ama crypto text için güzel görünür */
+}
+
+/* Copy Button */
+
+.btn {
+  background: var(--river-primary-700);
+  color: #fff;
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 500;
+  letter-spacing: 0.4px;
+  transition: all 0.25s ease;
+  box-shadow: 0 4px 12px rgba(106, 13, 173, 0.25);
+}
+
+.btn:hover {
+  background: var(--river-primary-500);
+  box-shadow: 0 1px 10px rgba(106, 13, 173, 0.35);
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  background: var(--river-primary-300);
+  transform: translateY(0px);
+  box-shadow: 0 3px 10px rgba(106, 13, 173, 0.22);
+}
+
+
+
+
+
+

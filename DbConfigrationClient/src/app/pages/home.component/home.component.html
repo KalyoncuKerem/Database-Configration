@@ -1,0 +1,153 @@
+<!-- FORM: submit'te onSubmit() çalışacak -->
+<form (ngSubmit)="onSubmit()">
+  <mat-card class="example-card" appearance="outlined">
+    <mat-card-header>
+    <mat-card-title>Enter Your Connection String Information </mat-card-title>
+    </mat-card-header>
+
+    <mat-card-content>
+      <div class="example-container">
+        <!-- Database Name -->
+        <mat-form-field>
+          <mat-label>Database Name to Save</mat-label>
+          <input
+            matInput
+            name="Name"
+            [(ngModel)]="Name"
+            placeholder="Ex: My First Database"
+          />
+        </mat-form-field>
+
+        <!-- Server Name -->
+        <mat-form-field>
+          <mat-label>Server Name</mat-label>
+          <input
+            matInput
+            name="serverName"
+            [(ngModel)]="serverName"
+            placeholder="Ex: MyServerName"
+          />
+        </mat-form-field>
+
+        <!-- Catalog -->
+        <mat-form-field>
+          <mat-label>Enter Catalog</mat-label>
+          <input
+            matInput
+            name="catalog"
+            [(ngModel)]="catalog"
+            placeholder="Ex: MyCatalog"
+          />
+        </mat-form-field>
+
+        <!-- Id Part (TrustedConnection = false iken görünsün) -->
+        <mat-form-field  *ngIf="!trustedConnection">
+          <mat-label>Id Part</mat-label>
+          <input
+            matInput
+            name="idPart"
+            [(ngModel)]="idPart"
+            placeholder="Ex: FirstUser"
+          />
+        </mat-form-field>
+
+        <!-- Db Password -->
+        <mat-form-field  *ngIf="!trustedConnection">
+          <mat-label>Db Password</mat-label>
+          <input
+            matInput
+            type="password"
+            name="dbPassword"
+            [(ngModel)]="dbPassword"
+            placeholder="Ex: Password123"
+          />
+        </mat-form-field>
+
+        <!-- Connection Timeout -->
+        <mat-form-field>
+          <mat-label>Connection Timeout</mat-label>
+          <input
+            matInput
+            type="number"
+            name="connectionTimeout"
+            [(ngModel)]="connectionTimeout"
+            placeholder="Ex: 30"
+          />
+        </mat-form-field>
+
+        <!-- MultipleActiveResultSets -->
+        <mat-form-field>
+          <mat-label>MultipleActiveResultSets</mat-label>
+          <mat-select
+            name="multipleActiveResultSets"
+            [(ngModel)]="multipleActiveResultSets"
+          >
+            <mat-option [value]="true">True</mat-option>
+            <mat-option [value]="false">False</mat-option>
+          </mat-select>
+        </mat-form-field>
+
+        <!-- Trusted Connection -->
+        <mat-form-field>
+          <mat-label>Trusted Connection</mat-label>
+          <mat-select
+            name="trustedConnection"
+            [(ngModel)]="trustedConnection"
+          >
+            <mat-option [value]="true">True</mat-option>
+            <mat-option [value]="false">False</mat-option>
+          </mat-select>
+        </mat-form-field>
+      </div>
+    </mat-card-content>
+
+    <mat-card-actions>
+      <button 
+      mat-stroked-button
+      class="btn"
+      type="button" 
+      [disabled]="loading">
+        {{ loading ? 'Saving...' : 'Save Connection String' }}
+      </button>
+
+      <!-- Sadece şifreli değeri görmek için (PreviewConstring) -->
+      <button
+        mat-stroked-button
+        class="btn"
+        type="button"
+        (click)="onPreview()"
+        [disabled]="loading"
+      >
+        Preview Encrypted
+      </button>
+    </mat-card-actions>
+  </mat-card>
+</form>
+
+<!-- Encrypted Value Card -->
+<mat-card class="example-card" appearance="outlined">
+  <mat-card-header>
+    <mat-card-title>Encrypted Version of Connection String</mat-card-title>
+  </mat-card-header>
+
+  <mat-card-content>
+    <p  class="encrypted-value">
+      {{ encryptedValue }}
+    </p>
+  </mat-card-content>
+
+  <mat-card-actions>
+    <button
+      mat-button
+      class="btn"
+      type="button"
+      (click)="copyEncrypted()"
+      [disabled]="!encryptedValue"
+    >
+      COPY
+    </button>
+  </mat-card-actions>
+</mat-card>
+
+
+

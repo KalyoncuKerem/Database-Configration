@@ -1,0 +1,69 @@
+.navbar-river {
+  background: linear-gradient(135deg, #6A0DAD, #9B4DCA) !important;
+  padding: 0.75rem 1rem;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.15);
+  
+  .navbar-brand {
+    font-size: 1.5rem;
+    padding: 0.25rem 0;
+    font-weight: 400;
+    color: white !important;
+    
+    img {
+      margin-right: 0.5rem;
+      vertical-align: middle;
+    }
+    
+    span {
+      font-weight: 300;
+    }
+    
+    strong {
+      font-weight: 600;
+    }
+  }
+  
+  .navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.2);
+    
+    &:focus {
+      box-shadow: 0 0 0 0.2rem rgba(255, 255, 255, 0.15);
+    }
+  }
+  
+  .nav-link {
+    font-size: 1rem;
+    padding: 0.5rem 1rem;
+    position: relative;
+    color: rgba(255, 255, 255, 0.85) !important;
+    
+    &:hover {
+      color: white !important;
+    }
+    
+    &.active {
+      color: white !important;
+      font-weight: 500;
+      
+      &:after {
+        content: '';
+        position: absolute;
+        left: 1rem;
+        right: 1rem;
+        bottom: 5px;
+        height: 2px;
+        background-color: white;
+        border-radius: 2px;
+      }
+    }
+  }
+  
+  .user-section {
+    display: flex;
+    align-items: center;
+    
+    .nav-link {
+      font-size: 0.95rem;
+    }
+  }
+} 

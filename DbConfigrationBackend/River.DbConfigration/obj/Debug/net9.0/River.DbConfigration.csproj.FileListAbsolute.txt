@@ -1,0 +1,90 @@
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\appsettings.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.staticwebassets.endpoints.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.exe
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.deps.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.runtimeconfig.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.pdb
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.csproj.AssemblyReference.cache
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.AssemblyInfoInputs.cache
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.AssemblyInfo.cs
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.csproj.CoreCompileInputs.cache
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\scopedcss\bundle\River.DbConfigration.styles.css
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.Db.E950C0CA.Up2Date
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\refint\River.DbConfigration.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.pdb
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.genruntimeconfig.cache
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\ref\River.DbConfigration.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\appsettings.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.staticwebassets.endpoints.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.exe
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.deps.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.runtimeconfig.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\River.DbConfigration.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\AutoMapper.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.AspNetCore.OpenApi.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.OpenApi.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Business.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Core.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Data.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\DataAccess.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Business.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Core.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Data.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\DataAccess.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.csproj.AssemblyReference.cache
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.AssemblyInfoInputs.cache
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.AssemblyInfo.cs
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.csproj.CoreCompileInputs.cache
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.MvcApplicationPartsAssemblyInfo.cs
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\scopedcss\bundle\River.DbConfigration.styles.css
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.Db.E950C0CA.Up2Date
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\refint\River.DbConfigration.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\River.DbConfigration.genruntimeconfig.cache
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\obj\Debug\net9.0\ref\River.DbConfigration.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\River.DbConfigration\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.InMemory.dll

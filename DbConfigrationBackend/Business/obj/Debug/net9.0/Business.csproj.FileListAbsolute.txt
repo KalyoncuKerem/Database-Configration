@@ -1,0 +1,38 @@
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\bin\Debug\net9.0\Business.deps.json
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\bin\Debug\net9.0\Business.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\bin\Debug\net9.0\Business.pdb
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\bin\Debug\net9.0\Core.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\bin\Debug\net9.0\Data.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\bin\Debug\net9.0\DataAccess.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\bin\Debug\net9.0\Core.pdb
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\bin\Debug\net9.0\DataAccess.pdb
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\bin\Debug\net9.0\Data.pdb
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\Business.csproj.AssemblyReference.cache
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\Business.AssemblyInfoInputs.cache
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\Business.AssemblyInfo.cs
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\Business.csproj.CoreCompileInputs.cache
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\Business.csproj.Up2Date
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\Business.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\refint\Business.dll
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\Business.pdb
+C:\Users\kalyo\source\repos\ETicaretUygulamasi\River.DbConfigration\Business\obj\Debug\net9.0\ref\Business.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\bin\Debug\net9.0\Business.deps.json
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\bin\Debug\net9.0\Business.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\bin\Debug\net9.0\Business.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\bin\Debug\net9.0\Core.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\bin\Debug\net9.0\Data.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\bin\Debug\net9.0\DataAccess.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\bin\Debug\net9.0\Core.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\bin\Debug\net9.0\DataAccess.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\bin\Debug\net9.0\Data.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\Business.csproj.AssemblyReference.cache
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\Business.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\Business.AssemblyInfoInputs.cache
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\Business.AssemblyInfo.cs
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\Business.csproj.CoreCompileInputs.cache
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\Business.csproj.Up2Date
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\Business.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\refint\Business.dll
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\Business.pdb
+C:\Users\kalyo\source\repos\DB Configration\River.DbConfigration\Business\obj\Debug\net9.0\ref\Business.dll

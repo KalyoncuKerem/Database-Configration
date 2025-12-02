@@ -1,0 +1,37 @@
+<nav class="navbar navbar-expand-lg navbar-dark navbar-river shadow-sm sticky-top">
+  <div class="container-fluid">
+    <a class="navbar-brand" routerLink="/dashboard">
+      <!-- <img src="+/assets/folyazilim_logo.jpg" alt="River Logo" height="32" class="me-2"> -->
+      <span>River</span><strong>Jobs</strong>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+            aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarNav">
+      <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link d-flex align-items-center" >
+            <!-- routerLink="/dashboard" [ngClass]="{'active': isActive('/dashboard')}" -->
+            <i class="fa fa-th-large me-1"></i> Süreç Servisleri
+          </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link d-flex align-items-center" >
+            <!-- routerLink="/exchange-rates" [ngClass]="{'active': isActive('/exchange-rates')}" -->
+            <i class="fa fa-chart-line me-1"></i> MB Döviz Kurları 
+          </a>
+        </li>
+      </ul>
+      <div class="navbar-nav user-section d-flex align-items-center">
+        <span class="nav-item nav-link text-light me-3">
+          <i class="fa fa-user-circle me-2"></i>
+          {{ username }}
+        </span>
+        <button class="btn btn-sm btn-outline-light rounded-pill" (click)="logout()">
+          <i class="fa fa-sign-out-alt me-1"></i> Çıkış
+        </button>
+      </div>
+    </div>
+  </div>
+</nav> 
